@@ -1,0 +1,145 @@
+// 使用 @use 导入 SCSS 模块
+@use 'variables' as *;
+
+// Tailwind CSS 导入
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// 自定义基础样式
+@layer base {
+  html {
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-sans bg-gray-50 text-gray-900;
+  }
+}
+
+// 自定义组件样式
+@layer components {
+  .layout-container {
+    @apply flex min-h-screen bg-gray-50;
+  }
+
+  .sidebar {
+    @apply w-72 transition-all duration-300 ease-in-out;
+
+    &.collapsed {
+      @apply w-16;
+    }
+  }
+
+  .main-content {
+    @apply flex-1 flex flex-col min-h-screen;
+  }
+
+  .header {
+    @apply h-16 shadow-material sticky top-0 z-20 bg-white;
+  }
+
+  .content-area {
+    @apply flex-1 p-6 overflow-y-auto bg-gray-50;
+  }
+
+  .footer {
+    @apply h-12 flex items-center justify-center border-t border-gray-200 bg-white;
+  }
+
+  // 响应式布局
+  @media (max-width: 960px) {
+    .sidebar {
+      @apply fixed top-0 left-0 h-screen z-50 -translate-x-full transition-transform duration-300;
+
+      &.open {
+        @apply translate-x-0;
+      }
+    }
+
+    .main-content {
+      @apply ml-0;
+    }
+
+    .content-area {
+      @apply p-4;
+    }
+  }
+}
+
+// 自定义工具类
+@layer utilities {
+  .text-truncate {
+    @apply overflow-hidden text-ellipsis whitespace-nowrap;
+  }
+
+  // 动画类
+  .fade-enter-active,
+  .fade-leave-active {
+    @apply transition-opacity duration-300;
+  }
+
+  .fade-enter-from,
+  .fade-leave-to {
+    @apply opacity-0;
+  }
+
+  .slide-enter-active,
+  .slide-leave-active {
+    @apply transition-transform duration-300;
+  }
+
+  .slide-enter-from {
+    @apply -translate-x-full;
+  }
+
+  .slide-leave-to {
+    @apply -translate-x-full;
+  }
+
+  // 自定义阴影
+  .shadow-material {
+    box-shadow:
+      0 2px 8px rgba(0, 0, 0, 0.08),
+      0 4px 16px rgba(0, 0, 0, 0.04);
+  }
+
+  .shadow-material-md {
+    box-shadow:
+      0 4px 12px rgba(0, 0, 0, 0.1),
+      0 8px 24px rgba(0, 0, 0, 0.06);
+  }
+
+  .shadow-material-lg {
+    box-shadow:
+      0 8px 32px rgba(0, 0, 0, 0.12),
+      0 16px 64px rgba(0, 0, 0, 0.08);
+  }
+
+  // 玻璃态效果
+  .glass {
+    @apply backdrop-blur-md bg-white/80 border border-white/20;
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-md bg-gray-900/80 border border-gray-800/20;
+  }
+
+  // 渐变文字效果
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent;
+  }
+
+  // 悬停缩放效果
+  .hover-scale {
+    @apply transform transition-transform duration-300 hover:scale-105;
+  }
+
+  // 平滑的颜色过渡
+  .smooth-transition {
+    @apply transition-all duration-300 ease-in-out;
+  }
+}

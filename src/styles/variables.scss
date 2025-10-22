@@ -1,0 +1,52 @@
+// 全局 SCSS 变量
+// 主题色彩
+$primary-color: #1976d2;
+$secondary-color: #424242;
+$accent-color: #82b1ff;
+$error-color: #ff5252;
+$info-color: #2196f3;
+$success-color: #4caf50;
+$warning-color: #fb8c00;
+
+// 布局尺寸
+$sidebar-width: 280px;
+$sidebar-width-collapsed: 64px;
+$header-height: 64px;
+$footer-height: 48px;
+
+// 间距
+$base-spacing: 8px;
+$section-spacing: 24px;
+$content-padding: 24px;
+
+// 阴影
+$box-shadow-light: 0 2px 4px rgba(0, 0, 0, 0.1);
+$box-shadow-medium: 0 4px 8px rgba(0, 0, 0, 0.12);
+$box-shadow-heavy: 0 8px 16px rgba(0, 0, 0, 0.15);
+
+// 圆角
+$border-radius-small: 4px;
+$border-radius-medium: 8px;
+$border-radius-large: 12px;
+
+// 字体
+$font-family-primary: 'Roboto', 'Microsoft YaHei', sans-serif;
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-base: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+
+// 动画时长
+$transition-duration-fast: 0.15s;
+$transition-duration-base: 0.3s;
+$transition-duration-slow: 0.5s;
+
+// Z-index
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;

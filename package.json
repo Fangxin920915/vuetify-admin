@@ -1,0 +1,53 @@
+{
+  "name": "vuetify-admin",
+  "version": "1.0.0",
+  "description": "基于 Vue 3 + TypeScript + Vite + Vuetify 构建的现代化后台管理系统",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --fix",
+    "format": "prettier --write src/",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "vue": "^3.5.12",
+    "vue-router": "^4.4.5",
+    "pinia": "^2.2.6",
+    "vuetify": "^3.7.4",
+    "axios": "^1.7.7",
+    "echarts": "^5.5.1",
+    "vue-echarts": "^7.0.3",
+    "@mdi/font": "^7.4.47"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.4",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "@vue/eslint-config-prettier": "^10.0.0",
+    "@vue/eslint-config-typescript": "^14.1.0",
+    "@vue/tsconfig": "^0.5.1",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^9.13.0",
+    "eslint-plugin-vue": "^9.29.0",
+    "postcss": "^8.4.32",
+    "prettier": "^3.3.3",
+    "sass": "^1.80.6",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.6.3",
+    "unplugin-vue-components": "^0.27.4",
+    "vite": "npm:rolldown-vite@7.1.14",
+    "vite-plugin-vuetify": "^2.0.4",
+    "vue-tsc": "^2.1.6"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.12.0",
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@7.1.14"
+    }
+  }
+}
